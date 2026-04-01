@@ -45,14 +45,14 @@
 ---
 
 # 📊 GitHub Stats:
+
 ![](https://github-readme-stats.vercel.app/api?username=roshan192004&theme=dark&hide_border=false&include_all_commits=false&count_private=false)
 
-![](https://nirzak-streak-stats.vercel.app/?user=roshan192004theme=dark&hide_border=false)
+![](https://nirzak-streak-stats.vercel.app/?user=roshan192004&theme=dark&hide_border=false)
 
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=roshan192004&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ---
-
 ### ✍️ Quote of the Day
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
