@@ -46,11 +46,11 @@
 
 # 📊 GitHub Stats:
 
-![](https://github-readme-stats.vercel.app/api?username=roshan192004&theme=dark&hide_border=false&include_all_commits=false&count_private=false)
+![Stats](https://github-readme-stats.vercel.app/api?username=roshan192004&show_icons=true&theme=tokyonight&cache_seconds=1800)
 
-![](https://nirzak-streak-stats.vercel.app/?user=roshan192004&theme=dark&hide_border=false)
+![Streak](https://nirzak-streak-stats.vercel.app/?user=roshan192004&theme=tokyonight)
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=roshan192004&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=roshan192004&layout=compact&theme=tokyonight)
 
 ---
 ### ✍️ Quote of the Day
